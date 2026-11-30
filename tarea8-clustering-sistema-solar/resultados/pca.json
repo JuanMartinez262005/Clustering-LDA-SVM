@@ -1,0 +1,93 @@
+{
+ "varianza_explicada": [
+  0.5676,
+  0.2985,
+  0.133,
+  0.0009
+ ],
+ "acumulada": [
+  0.5676,
+  0.8661,
+  0.9991,
+  1.0
+ ],
+ "cargas": {
+  "PC1": {
+   "a": -0.02,
+   "e": -0.425,
+   "R": 0.641,
+   "M": 0.639
+  },
+  "PC2": {
+   "a": 0.84,
+   "e": 0.483,
+   "R": 0.16,
+   "M": 0.186
+  },
+  "PC3": {
+   "a": -0.541,
+   "e": 0.766,
+   "R": 0.25,
+   "M": 0.241
+  },
+  "PC4": {
+   "a": 0.019,
+   "e": 0.005,
+   "R": 0.707,
+   "M": -0.707
+  }
+ },
+ "agrupar_sobre_componentes": {
+  "4": {
+   "varianza": 1.0,
+   "kmeans_tamanos": [
+    41,
+    57,
+    109
+   ],
+   "kmeans_ari_vs_original": 1.0,
+   "kmeans_ari_vs_orbit": 0.324,
+   "ward_tamanos": [
+    37,
+    62,
+    108
+   ],
+   "ward_ari_vs_original": 1.0,
+   "ward_ari_vs_orbit": 0.398
+  },
+  "3": {
+   "varianza": 0.9991,
+   "kmeans_tamanos": [
+    41,
+    57,
+    109
+   ],
+   "kmeans_ari_vs_original": 1.0,
+   "kmeans_ari_vs_orbit": 0.324,
+   "ward_tamanos": [
+    37,
+    62,
+    108
+   ],
+   "ward_ari_vs_original": 1.0,
+   "ward_ari_vs_orbit": 0.398
+  },
+  "2": {
+   "varianza": 0.8661,
+   "kmeans_tamanos": [
+    47,
+    52,
+    108
+   ],
+   "kmeans_ari_vs_original": 0.892,
+   "kmeans_ari_vs_orbit": 0.261,
+   "ward_tamanos": [
+    47,
+    57,
+    103
+   ],
+   "ward_ari_vs_original": 0.798,
+   "ward_ari_vs_orbit": 0.247
+  }
+ }
+}

@@ -1,0 +1,6 @@
+numpy
+pandas
+odfpy
+scipy
+scikit-learn
+matplotlib

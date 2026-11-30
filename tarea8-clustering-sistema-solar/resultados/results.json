@@ -1,0 +1,1852 @@
+{
+ "limpieza": {
+  "n_raw": 265,
+  "e_ge_1": 111,
+  "R33": 83,
+  "M_placeholder": 83,
+  "a_cero": 3,
+  "M_placeholder_con_R_valido": 19,
+  "descartadas": [
+   "Moon",
+   "Phobos",
+   "Deimos",
+   "Janus",
+   "Helene",
+   "Telesto",
+   "Calypso",
+   "Atlas",
+   "Prometheus",
+   "Pandora",
+   "Pan",
+   "Pallene",
+   "Daphnis",
+   "Naiad",
+   "Thalassa",
+   "Despina",
+   "Galatea",
+   "Larissa",
+   "Proteus",
+   "Charon",
+   "Nix",
+   "Hydra",
+   "Namaka",
+   "Hiʻiaka",
+   "Dysnomia",
+   "S/2004 S 3",
+   "S/2004 S 4",
+   "S/2004 S 6",
+   "S/2010 J 1",
+   "S/2010 J 2",
+   "6 Hebe",
+   "47171 Lempo",
+   "The Little Prince",
+   "762 Pulcova",
+   "4179 Toutatis",
+   "50000 Quaoar",
+   "2867 Šteins",
+   "5 Astraea",
+   "5145 Pholus",
+   "4769 Castalia",
+   "Remus",
+   "624 Hektor",
+   "216 Kleopatra",
+   "3753 Cruithne",
+   "3 Junon",
+   "10 Hygiea",
+   "21 Lutetia",
+   "253 Mathilde",
+   "7 Iris",
+   "433 Eros",
+   "Vanth",
+   "90377 Sedna",
+   "10199 Chariklo",
+   "87 Sylvia",
+   "(243) Ida I Dactyl",
+   "90482 Orcus",
+   "5335 Damocles",
+   "Romulus",
+   "Alexhelios",
+   "Cleoselene",
+   "8 Flora",
+   "2060 Chiron",
+   "5261 Eureka",
+   "588 Achilles",
+   "Weywot",
+   "28978 Ixion",
+   "Shoemaker-Levy 9",
+   "9 Metis",
+   "136108 Haumea",
+   "7066 Nessus",
+   "25143 Itokawa",
+   "10370 Hylonome",
+   "45 Eugenia",
+   "(308933) 2006 SQ372",
+   "2 Pallas",
+   "8405 Asbolus",
+   "20000 Varuna",
+   "4 Vesta",
+   "243 Ida",
+   "Comet Hyakutake",
+   "951 Gaspra",
+   "15760 Albion",
+   "Halley's Comet",
+   "Sun",
+   "Kerberos",
+   "S/2011 J 1",
+   "S/2011 J 2",
+   "Styx",
+   "S/2015 (136472) 1",
+   "S/2017 J 1",
+   "S/2016 J 1",
+   "Valetudo",
+   "S/2017 J 2",
+   "S/2017 J 3",
+   "Pandia",
+   "S/2017 J 5",
+   "S/2017 J 6",
+   "S/2017 J 7",
+   "S/2017 J 8",
+   "S/2017 J 9",
+   "Ersa",
+   "Ultima Thule",
+   "101955 Bennu"
+  ],
+  "n_clean": 162,
+  "por_clase": {
+   "0": 12,
+   "1": 150
+  }
+ },
+ "stats": {
+  "media": [
+   6.894404330083411,
+   0.21256901234567901,
+   1.1684317556849433,
+   16.356326754857967
+  ],
+  "desv": [
+   1.0864639323943097,
+   0.17140099728958416,
+   1.1720500711133373,
+   3.4710801392634316
+  ]
+ },
+ "codo": {
+  "J": [
+   648.0,
+   337.44,
+   202.12,
+   147.92,
+   102.68,
+   84.22,
+   68.52,
+   58.55,
+   48.76,
+   42.99
+  ],
+  "silhouette": [
+   NaN,
+   0.541,
+   0.581,
+   0.458,
+   0.493,
+   0.494,
+   0.514,
+   0.513,
+   0.487,
+   0.493
+  ],
+  "k_codo_cuerda": 3,
+  "k_silhouette": 3
+ },
+ "validacion_kmeans_max_dif_inercia": 0.137522920155547,
+ "kmeans": {
+  "2": {
+   "ari": 0.16639709523023602,
+   "cross": [
+    [
+     1,
+     11
+    ],
+    [
+     111,
+     39
+    ]
+   ],
+   "centroides_z": [
+    [
+     0.298,
+     0.473,
+     -0.527,
+     -0.516
+    ],
+    [
+     -0.667,
+     -1.059,
+     1.181,
+     1.155
+    ]
+   ],
+   "perfil": [
+    {
+     "km2": 0,
+     "n": 112,
+     "a_mediana_km": 20976900.0,
+     "R_mediana_km": 3.0,
+     "M_mediana_kg": 150000000000000.0,
+     "e_mediana": 0.264,
+     "n_orbit0": 1
+    },
+    {
+     "km2": 1,
+     "n": 50,
+     "a_mediana_km": 324715.5,
+     "R_mediana_km": 490.2,
+     "M_mediana_kg": 3.63e+20,
+     "e_mediana": 0.00345,
+     "n_orbit0": 11
+    }
+   ],
+   "inercia": 337.4394210973974
+  },
+  "3": {
+   "ari": 0.2897998241751402,
+   "cross": [
+    [
+     0,
+     0,
+     12
+    ],
+    [
+     108,
+     42,
+     0
+    ]
+   ],
+   "centroides_z": [
+    [
+     0.321,
+     0.512,
+     -0.538,
+     -0.524
+    ],
+    [
+     -1.373,
+     -1.158,
+     0.762,
+     0.705
+    ],
+    [
+     1.916,
+     -0.557,
+     2.173,
+     2.243
+    ]
+   ],
+   "perfil": [
+    {
+     "km3": 0,
+     "n": 108,
+     "a_mediana_km": 21020900.0,
+     "R_mediana_km": 3.0,
+     "M_mediana_kg": 150000000000000.0,
+     "e_mediana": 0.265,
+     "n_orbit0": 0
+    },
+    {
+     "km3": 1,
+     "n": 42,
+     "a_mediana_km": 192670.0,
+     "R_mediana_km": 84.5,
+     "M_mediana_kg": 6.55e+18,
+     "e_mediana": 0.0010500000000000002,
+     "n_orbit0": 0
+    },
+    {
+     "km3": 2,
+     "n": 12,
+     "a_mediana_km": 1102503621.5,
+     "R_mediana_km": 4720.65,
+     "M_mediana_kg": 2.7559999999999997e+24,
+     "e_mediana": 0.06616,
+     "n_orbit0": 12
+    }
+   ],
+   "inercia": 202.1150722088947
+  },
+  "4": {
+   "ari": 0.1500163438768805,
+   "cross": [
+    [
+     0,
+     0,
+     0,
+     12
+    ],
+    [
+     79,
+     39,
+     32,
+     0
+    ]
+   ],
+   "centroides_z": [
+    [
+     0.242,
+     0.056,
+     -0.678,
+     -0.66
+    ],
+    [
+     -1.371,
+     -1.152,
+     0.887,
+     0.834
+    ],
+    [
+     0.355,
+     1.474,
+     -0.222,
+     -0.228
+    ],
+    [
+     1.916,
+     -0.557,
+     2.173,
+     2.243
+    ]
+   ],
+   "perfil": [
+    {
+     "km4": 0,
+     "n": 79,
+     "a_mediana_km": 21148000.0,
+     "R_mediana_km": 2.0,
+     "M_mediana_kg": 90000000000000.0,
+     "e_mediana": 0.23,
+     "n_orbit0": 0
+    },
+    {
+     "km4": 1,
+     "n": 39,
+     "a_mediana_km": 185539.0,
+     "R_mediana_km": 113.4,
+     "M_mediana_kg": 8.29e+18,
+     "e_mediana": 0.0012,
+     "n_orbit0": 0
+    },
+    {
+     "km4": 2,
+     "n": 32,
+     "a_mediana_km": 19596150.0,
+     "R_mediana_km": 7.0,
+     "M_mediana_kg": 2545000000000000.0,
+     "e_mediana": 0.4575,
+     "n_orbit0": 0
+    },
+    {
+     "km4": 3,
+     "n": 12,
+     "a_mediana_km": 1102503621.5,
+     "R_mediana_km": 4720.65,
+     "M_mediana_kg": 2.7559999999999997e+24,
+     "e_mediana": 0.06616,
+     "n_orbit0": 12
+    }
+   ],
+   "inercia": 147.9166045329259
+  }
+ },
+ "kmeans_cuerpos_clave": {
+  "2": {
+   "Ganymede": 1,
+   "Titan": 1,
+   "Callisto": 1,
+   "Io": 1,
+   "Triton": 1,
+   "Mercury": 1,
+   "Mars": 1,
+   "Earth": 1,
+   "Pluto": 1,
+   "Uranus": 1
+  },
+  "3": {
+   "Ganymede": 1,
+   "Titan": 1,
+   "Callisto": 1,
+   "Io": 1,
+   "Triton": 1,
+   "Mercury": 2,
+   "Mars": 2,
+   "Earth": 2,
+   "Pluto": 2,
+   "Uranus": 2
+  },
+  "4": {
+   "Ganymede": 1,
+   "Titan": 1,
+   "Callisto": 1,
+   "Io": 1,
+   "Triton": 1,
+   "Mercury": 3,
+   "Mars": 3,
+   "Earth": 3,
+   "Pluto": 3,
+   "Uranus": 3
+  }
+ },
+ "kmeans_miembros": {
+  "2": {
+   "0": [
+    "Elara",
+    "Pasiphae",
+    "Sinope",
+    "Lysithea",
+    "Carme",
+    "Ananke",
+    "Leda",
+    "Callirrhoe",
+    "Themisto",
+    "Megaclite",
+    "Taygete",
+    "Chaldene",
+    "Harpalyke",
+    "Kalyke",
+    "Iocaste",
+    "Erinome",
+    "Isonoe",
+    "Praxidike",
+    "Autonoe",
+    "Thyone",
+    "Hermippe",
+    "Aitne",
+    "Eurydome",
+    "Euanthe",
+    "Euporie",
+    "Orthosie",
+    "Sponde",
+    "Kale",
+    "Pasithee",
+    "Hegemone",
+    "Mneme",
+    "Aoede",
+    "Thelxinoe",
+    "Arche",
+    "Kallichore",
+    "Helike",
+    "Carpo",
+    "Eukelade",
+    "Cyllene",
+    "Kore",
+    "Herse",
+    "S/2003 J 2",
+    "Eupheme",
+    "S/2003 J 4",
+    "Eirene",
+    "S/2003 J 9",
+    "S/2003 J 10",
+    "S/2003 J 12",
+    "Philophrosyne",
+    "S/2003 J 16",
+    "S/2003 J 18",
+    "S/2003 J 19",
+    "S/2003 J 23",
+    "Ymir",
+    "Paaliaq",
+    "Tarvos",
+    "Ijiraq",
+    "Suttungr",
+    "Kiviuq",
+    "Mundilfari",
+    "Albiorix",
+    "Skathi",
+    "Erriapus",
+    "Siarnaq",
+    "Thrymr",
+    "Narvi",
+    "Methone",
+    "Polydeuces",
+    "Aegir",
+    "Bebhionn",
+    "Bergelmir",
+    "Bestla",
+    "Farbauti",
+    "Fenrir",
+    "Fornjot",
+    "Hati",
+    "Hyrrokkin",
+    "Kari",
+    "Loge",
+    "Skoll",
+    "Surtur",
+    "Anthe",
+    "Jarnsaxa",
+    "Greip",
+    "Tarqeq",
+    "Aegaeon",
+    "S/2004 S 7",
+    "S/2004 S 12",
+    "S/2004 S 13",
+    "S/2004 S 17",
+    "S/2006 S 1",
+    "S/2006 S 3",
+    "S/2007 S 2",
+    "S/2007 S 3",
+    "S/2009 S 1",
+    "Caliban",
+    "Sycorax",
+    "Prospero",
+    "Setebos",
+    "Stephano",
+    "Trinculo",
+    "Francisco",
+    "Margaret",
+    "Ferdinand",
+    "Nereid",
+    "Halimede",
+    "Psamathe",
+    "Sao",
+    "Laomedeia",
+    "Neso",
+    "Dia",
+    "136199 Eris"
+   ],
+   "1": [
+    "Io",
+    "Europa",
+    "Ganymede",
+    "Callisto",
+    "Amalthea",
+    "Himalia",
+    "Thebe",
+    "Adrastea",
+    "Metis",
+    "Mimas",
+    "Enceladus",
+    "Tethys",
+    "Dione",
+    "Rhea",
+    "Titan",
+    "Hyperion",
+    "Iapetus",
+    "Phoebe",
+    "Epimetheus",
+    "Ariel",
+    "Umbriel",
+    "Titania",
+    "Oberon",
+    "Miranda",
+    "Cordelia",
+    "Ophelia",
+    "Bianca",
+    "Cressida",
+    "Desdemona",
+    "Juliet",
+    "Portia",
+    "Rosalind",
+    "Belinda",
+    "Puck",
+    "Perdita",
+    "Mab",
+    "Cupid",
+    "Triton",
+    "1 Ceres",
+    "Uranus",
+    "Pluto",
+    "Neptune",
+    "136472 Makemake",
+    "Jupiter",
+    "Mars",
+    "Mercury",
+    "Saturn",
+    "Earth",
+    "Venus",
+    "Hippocamp"
+   ]
+  },
+  "3": {
+   "0": [
+    "Elara",
+    "Pasiphae",
+    "Sinope",
+    "Lysithea",
+    "Carme",
+    "Ananke",
+    "Leda",
+    "Callirrhoe",
+    "Themisto",
+    "Megaclite",
+    "Taygete",
+    "Chaldene",
+    "Harpalyke",
+    "Kalyke",
+    "Iocaste",
+    "Erinome",
+    "Isonoe",
+    "Praxidike",
+    "Autonoe",
+    "Thyone",
+    "Hermippe",
+    "Aitne",
+    "Eurydome",
+    "Euanthe",
+    "Euporie",
+    "Orthosie",
+    "Sponde",
+    "Kale",
+    "Pasithee",
+    "Hegemone",
+    "Mneme",
+    "Aoede",
+    "Thelxinoe",
+    "Arche",
+    "Kallichore",
+    "Helike",
+    "Carpo",
+    "Eukelade",
+    "Cyllene",
+    "Kore",
+    "Herse",
+    "S/2003 J 2",
+    "Eupheme",
+    "S/2003 J 4",
+    "Eirene",
+    "S/2003 J 9",
+    "S/2003 J 10",
+    "S/2003 J 12",
+    "Philophrosyne",
+    "S/2003 J 16",
+    "S/2003 J 18",
+    "S/2003 J 19",
+    "S/2003 J 23",
+    "Ymir",
+    "Paaliaq",
+    "Tarvos",
+    "Ijiraq",
+    "Suttungr",
+    "Kiviuq",
+    "Mundilfari",
+    "Albiorix",
+    "Skathi",
+    "Erriapus",
+    "Siarnaq",
+    "Thrymr",
+    "Narvi",
+    "Aegir",
+    "Bebhionn",
+    "Bergelmir",
+    "Bestla",
+    "Farbauti",
+    "Fenrir",
+    "Fornjot",
+    "Hati",
+    "Hyrrokkin",
+    "Kari",
+    "Loge",
+    "Skoll",
+    "Surtur",
+    "Jarnsaxa",
+    "Greip",
+    "Tarqeq",
+    "Aegaeon",
+    "S/2004 S 7",
+    "S/2004 S 12",
+    "S/2004 S 13",
+    "S/2004 S 17",
+    "S/2006 S 1",
+    "S/2006 S 3",
+    "S/2007 S 2",
+    "S/2007 S 3",
+    "S/2009 S 1",
+    "Caliban",
+    "Sycorax",
+    "Prospero",
+    "Setebos",
+    "Stephano",
+    "Trinculo",
+    "Francisco",
+    "Margaret",
+    "Ferdinand",
+    "Nereid",
+    "Halimede",
+    "Psamathe",
+    "Sao",
+    "Laomedeia",
+    "Neso",
+    "Dia"
+   ],
+   "1": [
+    "Io",
+    "Europa",
+    "Ganymede",
+    "Callisto",
+    "Amalthea",
+    "Himalia",
+    "Thebe",
+    "Adrastea",
+    "Metis",
+    "Mimas",
+    "Enceladus",
+    "Tethys",
+    "Dione",
+    "Rhea",
+    "Titan",
+    "Hyperion",
+    "Iapetus",
+    "Phoebe",
+    "Epimetheus",
+    "Methone",
+    "Polydeuces",
+    "Anthe",
+    "Ariel",
+    "Umbriel",
+    "Titania",
+    "Oberon",
+    "Miranda",
+    "Cordelia",
+    "Ophelia",
+    "Bianca",
+    "Cressida",
+    "Desdemona",
+    "Juliet",
+    "Portia",
+    "Rosalind",
+    "Belinda",
+    "Puck",
+    "Perdita",
+    "Mab",
+    "Cupid",
+    "Triton",
+    "Hippocamp"
+   ],
+   "2": [
+    "1 Ceres",
+    "136199 Eris",
+    "Uranus",
+    "Pluto",
+    "Neptune",
+    "136472 Makemake",
+    "Jupiter",
+    "Mars",
+    "Mercury",
+    "Saturn",
+    "Earth",
+    "Venus"
+   ]
+  },
+  "4": {
+   "0": [
+    "Elara",
+    "Sinope",
+    "Lysithea",
+    "Carme",
+    "Ananke",
+    "Leda",
+    "Callirrhoe",
+    "Themisto",
+    "Taygete",
+    "Chaldene",
+    "Harpalyke",
+    "Kalyke",
+    "Iocaste",
+    "Erinome",
+    "Isonoe",
+    "Praxidike",
+    "Autonoe",
+    "Thyone",
+    "Hermippe",
+    "Aitne",
+    "Eurydome",
+    "Euanthe",
+    "Euporie",
+    "Orthosie",
+    "Sponde",
+    "Kale",
+    "Pasithee",
+    "Hegemone",
+    "Mneme",
+    "Thelxinoe",
+    "Arche",
+    "Kallichore",
+    "Helike",
+    "Eukelade",
+    "Cyllene",
+    "Kore",
+    "Herse",
+    "S/2003 J 2",
+    "Eupheme",
+    "S/2003 J 4",
+    "Eirene",
+    "S/2003 J 9",
+    "S/2003 J 10",
+    "S/2003 J 12",
+    "Philophrosyne",
+    "S/2003 J 16",
+    "S/2003 J 18",
+    "S/2003 J 19",
+    "S/2003 J 23",
+    "Ymir",
+    "Ijiraq",
+    "Suttungr",
+    "Mundilfari",
+    "Skathi",
+    "Methone",
+    "Polydeuces",
+    "Aegir",
+    "Bergelmir",
+    "Farbauti",
+    "Fenrir",
+    "Fornjot",
+    "Hyrrokkin",
+    "Loge",
+    "Anthe",
+    "Jarnsaxa",
+    "Greip",
+    "Tarqeq",
+    "Aegaeon",
+    "S/2004 S 13",
+    "S/2004 S 17",
+    "S/2006 S 1",
+    "S/2007 S 2",
+    "S/2007 S 3",
+    "S/2009 S 1",
+    "Caliban",
+    "Stephano",
+    "Trinculo",
+    "Francisco",
+    "Dia"
+   ],
+   "1": [
+    "Io",
+    "Europa",
+    "Ganymede",
+    "Callisto",
+    "Amalthea",
+    "Himalia",
+    "Thebe",
+    "Adrastea",
+    "Metis",
+    "Mimas",
+    "Enceladus",
+    "Tethys",
+    "Dione",
+    "Rhea",
+    "Titan",
+    "Hyperion",
+    "Iapetus",
+    "Phoebe",
+    "Epimetheus",
+    "Ariel",
+    "Umbriel",
+    "Titania",
+    "Oberon",
+    "Miranda",
+    "Cordelia",
+    "Ophelia",
+    "Bianca",
+    "Cressida",
+    "Desdemona",
+    "Juliet",
+    "Portia",
+    "Rosalind",
+    "Belinda",
+    "Puck",
+    "Perdita",
+    "Mab",
+    "Cupid",
+    "Triton",
+    "Hippocamp"
+   ],
+   "2": [
+    "Pasiphae",
+    "Megaclite",
+    "Aoede",
+    "Carpo",
+    "Paaliaq",
+    "Tarvos",
+    "Kiviuq",
+    "Albiorix",
+    "Erriapus",
+    "Siarnaq",
+    "Thrymr",
+    "Narvi",
+    "Bebhionn",
+    "Bestla",
+    "Hati",
+    "Kari",
+    "Skoll",
+    "Surtur",
+    "S/2004 S 7",
+    "S/2004 S 12",
+    "S/2006 S 3",
+    "Sycorax",
+    "Prospero",
+    "Setebos",
+    "Margaret",
+    "Ferdinand",
+    "Nereid",
+    "Halimede",
+    "Psamathe",
+    "Sao",
+    "Laomedeia",
+    "Neso"
+   ],
+   "3": [
+    "1 Ceres",
+    "136199 Eris",
+    "Uranus",
+    "Pluto",
+    "Neptune",
+    "136472 Makemake",
+    "Jupiter",
+    "Mars",
+    "Mercury",
+    "Saturn",
+    "Earth",
+    "Venus"
+   ]
+  }
+ },
+ "validacion_ward_max_dif_altura": 3.552713678800501e-15,
+ "ward": {
+  "alturas_ultimas": [
+   5.604,
+   6.86,
+   9.643,
+   10.225,
+   17.762,
+   23.703
+  ],
+  "tamanos_ultimas": [
+   24,
+   82,
+   109,
+   41,
+   53,
+   162
+  ],
+  "ari_vs_orbit": {
+   "2": 0.17071266675611163,
+   "3": 0.2949354997359103,
+   "4": 0.2648253454167873,
+   "5": 0.13908836292075172
+  },
+  "ari_vs_kmeans": {
+   "2": 0.7853649104667436,
+   "3": 0.8886907278986952,
+   "4": 0.4463012176739021
+  },
+  "tamanos": {
+   "2": [
+    53,
+    109
+   ],
+   "3": [
+    41,
+    109,
+    12
+   ],
+   "4": [
+    17,
+    24,
+    109,
+    12
+   ],
+   "5": [
+    17,
+    24,
+    82,
+    27,
+    12
+   ]
+  }
+ },
+ "bifurcacion1": {
+  "altura": 23.70289518564331,
+  "n_grandes": 53,
+  "n_pequenos": 109,
+  "dif_centroides_z": [
+   -1.053,
+   -1.587,
+   1.477,
+   1.438
+  ],
+  "contrib_pct": [
+   14.1,
+   32.0,
+   27.7,
+   26.2
+  ],
+  "medianas_grandes": {
+   "semimajorAxis": 238037.0,
+   "eccentricity": 0.0014,
+   "meanRadius": 476.2,
+   "mass_kg": 1.08e+20
+  },
+  "medianas_pequenos": {
+   "semimajorAxis": 21005800.0,
+   "eccentricity": 0.264,
+   "meanRadius": 3.0,
+   "mass_kg": 150000000000000.0
+  }
+ },
+ "bifurcacion2": {
+  "altura": 17.7619044827202,
+  "n_planetas": 12,
+  "n_satelites_regulares": 41,
+  "dif_centroides_z": [
+   3.393,
+   0.661,
+   1.524,
+   1.649
+  ],
+  "contrib_pct": [
+   67.8,
+   2.6,
+   13.7,
+   16.0
+  ],
+  "miembros_planetas": [
+   "1 Ceres",
+   "136199 Eris",
+   "Uranus",
+   "Pluto",
+   "Neptune",
+   "136472 Makemake",
+   "Jupiter",
+   "Mars",
+   "Mercury",
+   "Saturn",
+   "Earth",
+   "Venus"
+  ]
+ },
+ "cofenetica": {
+  "Jupiter-Saturn": 0.297,
+  "Jupiter-Uranus": 0.971,
+  "Earth-Mars": 0.733,
+  "Jupiter-Earth": 3.111,
+  "Jupiter-Ganymede": 17.762,
+  "Earth-Titan": 17.762,
+  "Mercury-Ganymede": 17.762,
+  "Jupiter-Elara": 23.703,
+  "Earth-Puck": 17.762,
+  "Ganymede-Elara": 23.703,
+  "Titan-Himalia": 23.703,
+  "Jupiter-Metis": 17.762
+ },
+ "corr_cofenetica": 0.8304922676222987,
+ "nombres_grupo_cut3": {
+  "0": [
+   "Io",
+   "Europa",
+   "Ganymede",
+   "Callisto",
+   "Amalthea",
+   "Thebe",
+   "Adrastea",
+   "Metis",
+   "Mimas",
+   "Enceladus",
+   "Tethys",
+   "Dione",
+   "Rhea",
+   "Titan",
+   "Iapetus",
+   "Epimetheus",
+   "Methone",
+   "Polydeuces",
+   "Anthe",
+   "Aegaeon",
+   "S/2009 S 1",
+   "Ariel",
+   "Umbriel",
+   "Titania",
+   "Oberon",
+   "Miranda",
+   "Cordelia",
+   "Ophelia",
+   "Bianca",
+   "Cressida",
+   "Desdemona",
+   "Juliet",
+   "Portia",
+   "Rosalind",
+   "Belinda",
+   "Puck",
+   "Perdita",
+   "Mab",
+   "Cupid",
+   "Triton",
+   "Hippocamp"
+  ],
+  "1": [
+   "Himalia",
+   "Elara",
+   "Pasiphae",
+   "Sinope",
+   "Lysithea",
+   "Carme",
+   "Ananke",
+   "Leda",
+   "Callirrhoe",
+   "Themisto",
+   "Megaclite",
+   "Taygete",
+   "Chaldene",
+   "Harpalyke",
+   "Kalyke",
+   "Iocaste",
+   "Erinome",
+   "Isonoe",
+   "Praxidike",
+   "Autonoe",
+   "Thyone",
+   "Hermippe",
+   "Aitne",
+   "Eurydome",
+   "Euanthe",
+   "Euporie",
+   "Orthosie",
+   "Sponde",
+   "Kale",
+   "Pasithee",
+   "Hegemone",
+   "Mneme",
+   "Aoede",
+   "Thelxinoe",
+   "Arche",
+   "Kallichore",
+   "Helike",
+   "Carpo",
+   "Eukelade",
+   "Cyllene",
+   "Kore",
+   "Herse",
+   "S/2003 J 2",
+   "Eupheme",
+   "S/2003 J 4",
+   "Eirene",
+   "S/2003 J 9",
+   "S/2003 J 10",
+   "S/2003 J 12",
+   "Philophrosyne",
+   "S/2003 J 16",
+   "S/2003 J 18",
+   "S/2003 J 19",
+   "S/2003 J 23",
+   "Hyperion",
+   "Phoebe",
+   "Ymir",
+   "Paaliaq",
+   "Tarvos",
+   "Ijiraq",
+   "Suttungr",
+   "Kiviuq",
+   "Mundilfari",
+   "Albiorix",
+   "Skathi",
+   "Erriapus",
+   "Siarnaq",
+   "Thrymr",
+   "Narvi",
+   "Aegir",
+   "Bebhionn",
+   "Bergelmir",
+   "Bestla",
+   "Farbauti",
+   "Fenrir",
+   "Fornjot",
+   "Hati",
+   "Hyrrokkin",
+   "Kari",
+   "Loge",
+   "Skoll",
+   "Surtur",
+   "Jarnsaxa",
+   "Greip",
+   "Tarqeq",
+   "S/2004 S 7",
+   "S/2004 S 12",
+   "S/2004 S 13",
+   "S/2004 S 17",
+   "S/2006 S 1",
+   "S/2006 S 3",
+   "S/2007 S 2",
+   "S/2007 S 3",
+   "Caliban",
+   "Sycorax",
+   "Prospero",
+   "Setebos",
+   "Stephano",
+   "Trinculo",
+   "Francisco",
+   "Margaret",
+   "Ferdinand",
+   "Nereid",
+   "Halimede",
+   "Psamathe",
+   "Sao",
+   "Laomedeia",
+   "Neso",
+   "Dia"
+  ],
+  "2": [
+   "1 Ceres",
+   "136199 Eris",
+   "Uranus",
+   "Pluto",
+   "Neptune",
+   "136472 Makemake",
+   "Jupiter",
+   "Mars",
+   "Mercury",
+   "Saturn",
+   "Earth",
+   "Venus"
+  ]
+ },
+ "clasificacion": {
+  "4 variables (a, e, R, M)": {
+   "cv_lda": [
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "cv_svm": [
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "insample_lda": [
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "insample_svm": [
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "err_lda": [],
+   "err_svm": [],
+   "hiper_finales": [
+    1,
+    0.05
+   ],
+   "hiper_por_pliegue": [
+    [
+     1.0,
+     0.05
+    ],
+    [
+     1.0,
+     0.05
+    ],
+    [
+     1.0,
+     0.05
+    ],
+    [
+     1.0,
+     0.05
+    ],
+    [
+     1.0,
+     0.05
+    ]
+   ],
+   "n_sv": 14,
+   "robustez_semillas_err_lda_svm": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "w_lda": [
+    0.811,
+    -0.376,
+    0.133,
+    0.427
+   ],
+   "autovalor": 2.9609088849871448
+  },
+  "solo físicas (R, M)": {
+   "cv_lda": [
+    [
+     9,
+     3
+    ],
+    [
+     7,
+     143
+    ]
+   ],
+   "cv_svm": [
+    [
+     7,
+     5
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "insample_lda": [
+    [
+     9,
+     3
+    ],
+    [
+     7,
+     143
+    ]
+   ],
+   "insample_svm": [
+    [
+     12,
+     0
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "err_lda": [
+    "Io",
+    "Europa",
+    "Ganymede",
+    "Callisto",
+    "Titan",
+    "Perdita",
+    "Triton",
+    "1 Ceres",
+    "Pluto",
+    "136472 Makemake"
+   ],
+   "err_svm": [
+    "1 Ceres",
+    "136199 Eris",
+    "Pluto",
+    "Mars",
+    "Mercury"
+   ],
+   "hiper_finales": [
+    100,
+    4
+   ],
+   "hiper_por_pliegue": [
+    [
+     100.0,
+     4.0
+    ],
+    [
+     100.0,
+     4.0
+    ],
+    [
+     100.0,
+     1.0
+    ],
+    [
+     100.0,
+     0.05
+    ],
+    [
+     100.0,
+     4.0
+    ]
+   ],
+   "n_sv": 34,
+   "robustez_semillas_err_lda_svm": [
+    [
+     10,
+     6
+    ],
+    [
+     10,
+     6
+    ],
+    [
+     9,
+     7
+    ],
+    [
+     9,
+     5
+    ]
+   ],
+   "w_lda": [
+    0.443,
+    -0.897
+   ],
+   "autovalor": 0.696717594636496
+  },
+  "solo órbita (a)": {
+   "cv_lda": [
+    [
+     7,
+     5
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "cv_svm": [
+    [
+     10,
+     2
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "insample_lda": [
+    [
+     7,
+     5
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "insample_svm": [
+    [
+     11,
+     1
+    ],
+    [
+     0,
+     150
+    ]
+   ],
+   "err_lda": [
+    "1 Ceres",
+    "Mars",
+    "Mercury",
+    "Earth",
+    "Venus"
+   ],
+   "err_svm": [
+    "Mercury",
+    "Venus"
+   ],
+   "hiper_finales": [
+    1,
+    1
+   ],
+   "hiper_por_pliegue": [
+    [
+     1.0,
+     4.0
+    ],
+    [
+     1.0,
+     4.0
+    ],
+    [
+     1.0,
+     4.0
+    ],
+    [
+     1.0,
+     0.25
+    ],
+    [
+     100.0,
+     0.05
+    ]
+   ],
+   "n_sv": 13,
+   "robustez_semillas_err_lda_svm": [
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     2
+    ],
+    [
+     5,
+     1
+    ],
+    [
+     5,
+     1
+    ]
+   ],
+   "w_lda": [
+    1.0
+   ],
+   "autovalor": 0.41582907355660376
+  }
+ },
+ "validacion_clasificadores": {
+  "lda_acuerdo_pred": 1.0,
+  "svm_acuerdo_pred": 1.0,
+  "svm_sv_propio": 14,
+  "svm_sv_sklearn": 14
+ },
+ "pares_cercanos_RM": [
+  {
+   "cuerpo0": "136472 Makemake",
+   "R0": 725.0,
+   "M0": 4.4e+21,
+   "cercano1": "Titania",
+   "R1": 788.9,
+   "M1": 3.42e+21,
+   "dist_z": 0.04442369362302871
+  },
+  {
+   "cuerpo0": "136199 Eris",
+   "R0": 1163.0,
+   "M0": 1.66e+22,
+   "cercano1": "Triton",
+   "R1": 1353.4,
+   "M1": 2.14e+22,
+   "dist_z": 0.06454556868402173
+  },
+  {
+   "cuerpo0": "Pluto",
+   "R0": 1188.3,
+   "M0": 1.3e+22,
+   "cercano1": "Triton",
+   "R1": 1353.4,
+   "M1": 2.14e+22,
+   "dist_z": 0.07882325194788098
+  },
+  {
+   "cuerpo0": "1 Ceres",
+   "R0": 476.2,
+   "M0": 9.39e+20,
+   "cercano1": "Umbriel",
+   "R1": 584.7,
+   "M1": 1.22e+21,
+   "dist_z": 0.08281111092485123
+  },
+  {
+   "cuerpo0": "Mercury",
+   "R0": 2439.4,
+   "M0": 3.3e+23,
+   "cercano1": "Ganymede",
+   "R1": 2631.2,
+   "M1": 1.48e+23,
+   "dist_z": 0.10417577571389125
+  },
+  {
+   "cuerpo0": "Mars",
+   "R0": 3389.5,
+   "M0": 6.42e+23,
+   "cercano1": "Ganymede",
+   "R1": 2631.2,
+   "M1": 1.48e+23,
+   "dist_z": 0.20618574768786632
+  },
+  {
+   "cuerpo0": "Venus",
+   "R0": 6051.8,
+   "M0": 4.87e+24,
+   "cercano1": "Ganymede",
+   "R1": 2631.2,
+   "M1": 1.48e+23,
+   "dist_z": 0.5350925101547057
+  },
+  {
+   "cuerpo0": "Earth",
+   "R0": 6371.0084,
+   "M0": 5.97e+24,
+   "cercano1": "Ganymede",
+   "R1": 2631.2,
+   "M1": 1.48e+23,
+   "dist_z": 0.5668940138308484
+  },
+  {
+   "cuerpo0": "Uranus",
+   "R0": 25362.0,
+   "M0": 8.68e+25,
+   "cercano1": "Ganymede",
+   "R1": 2631.2,
+   "M1": 1.48e+23,
+   "dist_z": 1.1579868292091187
+  },
+  {
+   "cuerpo0": "Neptune",
+   "R0": 24622.0,
+   "M0": 1.02e+26,
+   "cercano1": "Ganymede",
+   "R1": 2631.2,
+   "M1": 1.48e+23,
+   "dist_z": 1.1641480701282916
+  },
+  {
+   "cuerpo0": "Saturn",
+   "R0": 58232.0,
+   "M0": 5.68e+26,
+   "cercano1": "Ganymede",
+   "R1": 2631.2,
+   "M1": 1.48e+23,
+   "dist_z": 1.543724958099259
+  },
+  {
+   "cuerpo0": "Jupiter",
+   "R0": 69911.0,
+   "M0": 1.9e+27,
+   "cercano1": "Ganymede",
+   "R1": 2631.2,
+   "M1": 1.48e+23,
+   "dist_z": 1.696450474241825
+  }
+ ],
+ "pregunta1": {
+  "Referencia: limpio + log10 + z": {
+   "n": 162,
+   "tamanos": [
+    42,
+    12,
+    108
+   ],
+   "ari_orbit": 0.2897998241751402,
+   "ari_vs_referencia": 1.0,
+   "share_var": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "centroides_orig": [
+    [
+     973963.0476190476,
+     0.014100476190476188,
+     541.0595238095239,
+     1.3443015519880956e+22
+    ],
+    [
+     2783443416.1666665,
+     0.11717166666666663,
+     16660.93403333333,
+     2.2238724491666667e+26
+    ],
+    [
+     19813542.759259257,
+     0.300350925925926,
+     7.992592592592593,
+     3.2747318703703706e+17
+    ]
+   ]
+  },
+  "A: limpio, SIN log ni z (unidades físicas)": {
+   "n": 162,
+   "tamanos": [
+    160,
+    1,
+    1
+   ],
+   "ari_orbit": 0.25161896942167367,
+   "ari_vs_referencia": 0.04540253044776363,
+   "share_var": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "centroides_orig": [
+    [
+     208606767.60625,
+     0.21456737499999998,
+     596.0994275,
+     1.25757238136837e+24
+    ],
+    [
+     778340821.0,
+     0.0489,
+     69911.0,
+     1.9e+27
+    ],
+    [
+     1426666422.0,
+     0.0565,
+     58232.0,
+     5.68e+26
+    ]
+   ]
+  },
+  "B: limpio, z-score SIN log10": {
+   "n": 162,
+   "tamanos": [
+    155,
+    5,
+    2
+   ],
+   "ari_orbit": 0.6933725150425023,
+   "ari_vs_referencia": 0.16271181590587833,
+   "share_var": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "centroides_orig": [
+    [
+     20245929.703225806,
+     0.2156673548387097,
+     273.0039251612904,
+     7.985536141251097e+22
+    ],
+    [
+     6047792742.6,
+     0.18046800000000002,
+     10612.060000000001,
+     3.7766800000000006e+25
+    ],
+    [
+     1102503621.5,
+     0.0527,
+     64071.5,
+     1.234e+27
+    ]
+   ]
+  },
+  "C: log10 + z, CON valores corruptos": {
+   "n": 262,
+   "tamanos": [
+    141,
+    89,
+    32
+   ],
+   "ari_orbit": 0.04069488590882638,
+   "ari_vs_referencia": 0.4068638287320913,
+   "share_var": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "centroides_orig": [
+    [
+     2205061399.9219856,
+     6.892642836879431,
+     30.412056737588657,
+     8.83414895035461e+17
+    ],
+    [
+     21133666.292134833,
+     299.64044943820227,
+     4.050561797752809,
+     1.5090438202247192e+16
+    ],
+    [
+     1245363858.71875,
+     0.765523125,
+     6923.915887499999,
+     8.3415282153125e+25
+    ]
+   ]
+  },
+  "D: datos crudos (corruptos), sin log ni z": {
+   "n": 265,
+   "tamanos": [
+    263,
+    1,
+    1
+   ],
+   "ari_orbit": 0.036076485619598045,
+   "ari_vs_referencia": 0.02264084815561202,
+   "share_var": [
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "centroides_orig": [
+    [
+     1337900594.475285,
+     105.18749231939167,
+     594.5585870722433,
+     2.9250538207321266e+24
+    ],
+    [
+     0.0,
+     0.0,
+     696342.0,
+     1.99e+30
+    ],
+    [
+     778340821.0,
+     0.0489,
+     69911.0,
+     1.9e+27
+    ]
+   ]
+  }
+ },
+ "pregunta1_C_centinelas": {
+  "n_centinela_R33": 81,
+  "reparto_en_clusters": [
+   79,
+   0,
+   2
+  ],
+  "z_e_max": 3.0235172128278687,
+  "z_e_mediana": -0.6845096364266141
+ },
+ "pregunta1_C_e": {
+  "e_ge1": 111,
+  "e_lt1": 151,
+  "z_menor": -0.6859544464038699,
+  "z_mayor": 3.0235172128278687
+ },
+ "rangos_originales": {
+  "semimajorAxis": [
+   49800.0,
+   10180122852.0
+  ],
+  "eccentricity": [
+   0.0,
+   0.7512
+  ],
+  "meanRadius": [
+   0.3,
+   69911.0
+  ],
+  "mass_kg": [
+   100000000000.0,
+   1.9e+27
+  ]
+ }
+}
